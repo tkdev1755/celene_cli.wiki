@@ -19,12 +19,12 @@ Ce document vise à expliquer le fonctionnement de l’application
 
 > Les fichiers dans les dossiers `view` et `controller` n'introduisent que des éléments d'affichage et des gestion d'état et font appels aux fonctions des fichiers cités plus haut
 
-## Fonctionnement de l’application
+# Fonctionnement de l’application
 
-### Au démarrage
+## Au démarrage
 
 - .
 
-### Lors de l’utilisation
+## Lors de l’utilisation
 
-### A l'arrêt
+## A l'arrêt
