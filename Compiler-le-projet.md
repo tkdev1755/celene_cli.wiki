@@ -58,7 +58,8 @@ sudo apt-get update && sudo apt-get install dart // Installe dart
 >>  Vous devrez installer GCC ou Clang pour pouvoir compiler le code de la librairie C, le détail pour l’installer est donné dans les sections pour chaque OS
 
 ### Spécifiques à MacOS
-        - Étant que vous allez être amené à compiler du code C pour pouvoir générer la librairie faisant interface avec le code Dart, vous devez installer les outils de développement d’Apple pour pouvoir communiquer avec la librairie `Security.h`
+
+Étant que vous allez être amené à compiler du code C pour pouvoir générer la librairie faisant interface avec le code Dart, vous devez installer les outils de développement d’Apple pour pouvoir communiquer avec la librairie `Security.h`
 
 Afin d’installer ces outils sans avoir à installer Xcode complètement, tapez la commande suivante dans votre terminal
 
@@ -89,7 +90,7 @@ Une fois ces outils installés vous pouvez désormais continuer le processus de 
 
 Pour pouvoir compiler la librairie C, vous devez installer GCC à travers la méthode suivante, je considère que vous avez Chocolatey d’installé sur votre système, si c’est pas le cas, installez-le à l’adresse suivante [`https://chocolatey.org`](https://chocolatey.org)
 
-- Tout d’abord, veuillez installer `mingw` à l'aide de chocolatey (Version de GCC faite pour Windows)
+Tout d’abord, veuillez installer `mingw` à l'aide de chocolatey (Version de GCC faite pour Windows)
 
 ```bash
 choco install mingw -y
@@ -113,13 +114,13 @@ dart run -DDEBUG=true
 
 # Compiler le programme
 
-- J’ai écrit plusieurs scripts pour compiler le programme, ces derniers sont trouvables dans le dossier `buildScripts` à la racine du projet
+J’ai écrit plusieurs scripts pour compiler le programme, ces derniers sont trouvables dans le dossier `buildScripts` à la racine du projet
 
-    Je vous recommande d’utiliser le script `makeReleaseZip.sh` qui compilera tout les éléments et créera une archive contenant le binaire du programme, le fichier de librairie dynamique, et un script d'installation
+Je vous recommande d’utiliser le script `makeReleaseZip.sh` qui compilera tout les éléments et créera une archive contenant le binaire du programme, le fichier de librairie dynamique, et un script d'installation
 
-    Pour pouvoir l’utiliser vous devez avoir la variable d’environnement $CELENE_CLI_PROJROOT réglée au chemin de la racine du projet
+Pour pouvoir l’utiliser vous devez avoir la variable d’environnement $CELENE_CLI_PROJROOT réglée au chemin de la racine du projet
 
-    Afin de l’utiliser vous devez taper les commandes suivantes
+Afin de l’utiliser vous devez taper les commandes suivantes
 
 ```bash
 cd buildScripts
