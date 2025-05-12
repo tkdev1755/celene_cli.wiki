@@ -13,9 +13,9 @@ Afin de pouvoir compiler l’application, vous aurez besoin des outils suivants
 
 N’importe quel éditeur de texte est utilisable pour développer en Dart, vous pouvez utiliser VSCode qui possède une extension dédiée au Dev Dart et si vous souhaitez un IDE complet, Android Studio est l’IDE dédié pour le développement d’application Dart/Flutter
 
-+ ## Installation du SDK Dart
+## Installation du SDK Dart
 
-    **Note : Si vous avez déjà codé des applications Flutter sur votre machine et n’avez pas désinstallé le SDK Flutter, le SDK Dart est déjà installé**
+**Note : Si vous avez déjà codé des applications Flutter sur votre machine et n’avez pas désinstallé le SDK Flutter, le SDK Dart est déjà installé**
 
 ### Sur Windows 
 - Afin de pouvoir installer Dart vous devez d’aborder installer le gestionnaire de paquet Chocolatey → [`https://chocolatey.org`](https://chocolatey.org)
