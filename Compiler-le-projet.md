@@ -35,7 +35,7 @@ brew install dart
  - Une fois l’installation terminée, ouvrez un nouveau terminal et tapez la commande `dart --version` pour vous assurer que le SDK Dart est installé correctement
 
 
-Sur GNU/Linux
+### Sur GNU/Linux
 - Afin d’installer Dart, vous pouvez utiliser votre gestionnaire de paquet selon votre distribution. Pour ce guide je donnerai les instructions d’installation pour `debian` 
 - Pour lancer l’installation tapez les commandes suivantes dans votre terminal
 
